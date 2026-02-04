@@ -1,0 +1,279 @@
+{
+  "diseases": [
+    {
+      "disease_id": "D001",
+      "name": "Diabetes Typ 2",
+      "category": "Chronische Erkrankungen",
+      "overview": "Eine chronische Stoffwechselerkrankung, bei der der Körper Zucker (Glukose) nicht richtig verwerten kann.",
+      "symptoms": {
+        "common": [
+          {"symptom": "Vermehrter Durst", "severity": "mittel"},
+          {"symptom": "Häufiges Wasserlassen", "severity": "mittel"},
+          {"symptom": "Ständiges Hungergefühl", "severity": "mittel"},
+          {"symptom": "Müdigkeit und Erschöpfung", "severity": "mittel"},
+          {"symptom": "Verschwommenes Sehen", "severity": "hoch"},
+          {"symptom": "Gewichtsverlust trotz normalem Essen", "severity": "hoch"}
+        ],
+        "emergency": [
+          "Extremer Durst und trockener Mund",
+          "Verwirrtheit und Desorientierung",
+          "Bewusstlosigkeit",
+          "Schnelle, tiefe Atmung",
+          "Fruchtiger Geruch der Atemluft"
+        ]
+      },
+      "causes": [
+        "Insulinresistenz der Körperzellen",
+        "Gestörte Insulinproduktion der Bauchspeicheldrüse",
+        "Genetische Veranlagung",
+        "Übergewicht und Fettleibigkeit",
+        "Bewegungsmangel"
+      ],
+      "prevention": [
+        "Gesundes Körpergewicht halten",
+        "Regelmäßige körperliche Aktivität (mind. 150 Min./Woche)",
+        "Ausgewogene, ballaststoffreiche Ernährung",
+        "Verzicht auf zuckerhaltige Getränke",
+        "Regelmäßige Gesundheitschecks"
+      ],
+      "treatment": {
+        "medications": [
+          {
+            "name": "Metformin",
+            "type": "Biguanid",
+            "purpose": "Verringert die Zuckerfreisetzung aus der Leber"
+          },
+          {
+            "name": "Insulin",
+            "type": "Hormontherapie",
+            "purpose": "Senkung des Blutzuckerspiegels"
+          }
+        ],
+        "lifestyle": [
+          "Blutzuckerselbstkontrolle",
+          "Kohlenhydratarme Ernährung",
+          "Regelmäßige Bewegung",
+          "Stressmanagement",
+          "Raucherstop"
+        ]
+      }
+    },
+    {
+      "disease_id": "D002",
+      "name": "Hypertonie (Bluthochdruck)",
+      "category": "Herz-Kreislauf-Erkrankungen",
+      "overview": "Chronisch erhöhter Blutdruck in den Arterien, der das Risiko für Herz-Kreislauf-Erkrankungen erhöht.",
+      "symptoms": {
+        "common": [
+          {"symptom": "Kopfschmerzen", "severity": "mittel"},
+          {"symptom": "Schwindel", "severity": "mittel"},
+          {"symptom": "Nasenbluten", "severity": "niedrig"},
+          {"symptom": "Atemnot", "severity": "hoch"},
+          {"symptom": "Brustschmerzen", "severity": "hoch"}
+        ],
+        "emergency": [
+          "Starke Brustschmerzen",
+          "Plötzliche Sehstörungen",
+          "Verwirrtheit",
+          "Krampfanfälle",
+          "Bewusstlosigkeit"
+        ]
+      },
+      "causes": [
+        "Genetische Veranlagung",
+        "Ungesunde Ernährung (hoher Salz-Konsum)",
+        "Übergewicht",
+        "Bewegungsmangel",
+        "Stress",
+        "Alkohol- und Tabakkonsum"
+      ],
+      "prevention": [
+        "Salzarme Ernährung",
+        "Regelmäßige Bewegung",
+        "Gewichtskontrolle",
+        "Stressreduktion",
+        "Regelmäßige Blutdruckmessungen"
+      ],
+      "treatment": {
+        "medications": [
+          {
+            "name": "Ramipril",
+            "type": "ACE-Hemmer",
+            "purpose": "Erweiterung der Blutgefäße"
+          },
+          {
+            "name": "Amlodipin",
+            "type": "Kalziumantagonist",
+            "purpose": "Entspannung der Gefäßmuskulatur"
+          }
+        ],
+        "lifestyle": [
+          "Ausgewogene Ernährung (DASH-Diät)",
+          "Regelmäßige körperliche Aktivität",
+          "Gewichtsreduktion bei Übergewicht",
+          "Stressmanagement",
+          "Begrenzung des Alkoholkonsums"
+        ]
+      }
+    },
+    {
+      "disease_id": "D003",
+      "name": "Influenza (Grippe)",
+      "category": "Infektionskrankheiten",
+      "overview": "Akute virale Atemwegserkrankung, die durch Influenza-Viren verursacht wird und saisonal auftritt.",
+      "symptoms": {
+        "common": [
+          {"symptom": "Plötzliches Fieber", "severity": "hoch"},
+          {"symptom": "Gliederschmerzen", "severity": "mittel"},
+          {"symptom": "Kopfschmerzen", "severity": "mittel"},
+          {"symptom": "Trockener Husten", "severity": "mittel"},
+          {"symptom": "Halsschmerzen", "severity": "mittel"},
+          {"symptom": "Starke Müdigkeit", "severity": "hoch"}
+        ],
+        "emergency": [
+          "Atembeschwerden oder Kurzatmigkeit",
+          "Brustschmerzen",
+          "Anhaltendes hohes Fieber",
+          "Starke Benommenheit",
+          "Dehydrierung"
+        ]
+      },
+      "causes": [
+        "Influenza-Viren (Typ A, B oder C)",
+        "Tröpfcheninfektion",
+        "Kontakt mit kontaminierten Oberflächen"
+      ],
+      "prevention": [
+        "Jährliche Grippeimpfung",
+        "Regelmäßiges Händewaschen",
+        "Abstand zu erkrankten Personen halten",
+        "Stärkung des Immunsystems"
+      ],
+      "treatment": {
+        "medications": [
+          {
+            "name": "Oseltamivir (Tamiflu)",
+            "type": "Virostatikum",
+            "purpose": "Hemmung der Virusvermehrung"
+          }
+        ],
+        "lifestyle": [
+          "Bettruhe",
+          "Ausreichende Flüssigkeitszufuhr",
+          "Fiebersenkende Maßnahmen",
+          "Isolation zur Vermeidung der Ansteckung"
+        ]
+      }
+    },
+    {
+      "disease_id": "D004",
+      "name": "Asthma bronchiale",
+      "category": "Chronische Erkrankungen",
+      "overview": "Chronische entzündliche Erkrankung der Atemwege, die zu anfallsweiser Atemnot führt.",
+      "symptoms": {
+        "common": [
+          {"symptom": "Atemnot", "severity": "hoch"},
+          {"symptom": "Pfeifende Atmung", "severity": "mittel"},
+          {"symptom": "Brustenge", "severity": "mittel"},
+          {"symptom": "Husten (besonders nachts)", "severity": "mittel"}
+        ],
+        "emergency": [
+          "Schwere Atemnot",
+          "Bläuliche Verfärbung der Lippen",
+          "Sprechen nur in kurzen Sätzen möglich",
+          "Herrasen",
+          "Verwirrtheit"
+        ]
+      },
+      "causes": [
+        "Genetische Veranlagung",
+        "Allergene (Pollen, Hausstaubmilben)",
+        "Infektionen der Atemwege",
+        "Kälte oder körperliche Anstrengung",
+        "Bestimmte Medikamente"
+      ],
+      "prevention": [
+        "Vermeidung bekannter Auslöser",
+        "Regelmäßige Medikamenteneinnahme",
+        "Atemtechniken erlernen",
+        "Impfung gegen Grippe und Lungenentzündung"
+      ],
+      "treatment": {
+        "medications": [
+          {
+            "name": "Salbutamol-Spray",
+            "type": "Bedarfsspray",
+            "purpose": "Schnelle Erweiterung der Bronchien"
+          },
+          {
+            "name": "Kortison-Spray",
+            "type": "Entzündungshemmer",
+            "purpose": "Reduzierung der Entzündung"
+          }
+        ],
+        "lifestyle": [
+          "Regelmäßige Kontrolle der Lungenfunktion",
+          "Asthma-Tagebuch führen",
+          "Vermeidung von Rauch und Schadstoffen",
+          "Atemgymnastik"
+        ]
+      }
+    },
+    {
+      "disease_id": "D005",
+      "name": "Migräne",
+      "category": "Neurologische Erkrankungen",
+      "overview": "Wiederkehrende, meist einseitige Kopfschmerzattacken, die von weiteren Symptomen begleitet werden.",
+      "symptoms": {
+        "common": [
+          {"symptom": "Pulsierende Kopfschmerzen", "severity": "hoch"},
+          {"symptom": "Übelkeit", "severity": "mittel"},
+          {"symptom": "Lichtempfindlichkeit", "severity": "mittel"},
+          {"symptom": "Lärmempfindlichkeit", "severity": "mittel"},
+          {"symptom": "Sehstörungen (Aura)", "severity": "mittel"}
+        ],
+        "emergency": [
+          "Plötzliche, ungewöhnlich starke Kopfschmerzen",
+          "Kopfschmerzen mit Fieber und Nackensteifigkeit",
+          "Kopfschmerzen nach Kopfverletzung",
+          "Verwirrtheit oder Bewusstseinsstörungen"
+        ]
+      },
+      "causes": [
+        "Genetische Faktoren",
+        "Hormonelle Schwankungen",
+        "Bestimmte Nahrungsmittel",
+        "Stress",
+        "Schlafmangel",
+        "Wetterwechsel"
+      ],
+      "prevention": [
+        "Regelmäßiger Schlaf-Wach-Rhythmus",
+        "Stressmanagement",
+        "Vermeidung bekannter Auslöser",
+        "Regelmäßige Mahlzeiten",
+        "Ausreichend Flüssigkeit"
+      ],
+      "treatment": {
+        "medications": [
+          {
+            "name": "Ibuprofen",
+            "type": "Schmerzmittel",
+            "purpose": "Akute Schmerzlinderung"
+          },
+          {
+            "name": "Triptane",
+            "type": "Migränemittel",
+            "purpose": "Gezielte Migränetherapie"
+          }
+        ],
+        "lifestyle": [
+          "Führen eines Migränetagebuchs",
+          "Entspannungstechniken",
+          "Regelmäßige Bewegung",
+          "Ausreichend Schlaf"
+        ]
+      }
+    }
+  ]
+}

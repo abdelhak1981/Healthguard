@@ -1,0 +1,47 @@
+{
+  "export_date": "2025-11-14T12:11:55.776180",
+  "app_version": "2.1.0",
+  "user_profile": {
+    "personal_info": {
+      "name": "abdelhak Elbay",
+      "age": "44",
+      "blood_type": "o-"
+    },
+    "medical_history": {
+      "conditions": [],
+      "allergies": []
+    },
+    "medications": []
+  },
+  "disease_count": 5,
+  "categories": [
+    {
+      "id": "CAT001",
+      "name": "Chronische Erkrankungen",
+      "description": "Langfristige Gesundheitszustände die kontinuierliche Behandlung erfordern",
+      "color": "#3498DB",
+      "icon": "🩺"
+    },
+    {
+      "id": "CAT002",
+      "name": "Herz-Kreislauf-Erkrankungen",
+      "description": "Erkrankungen des Herzens und der Blutgefäße",
+      "color": "#E74C3C",
+      "icon": "❤️"
+    },
+    {
+      "id": "CAT003",
+      "name": "Infektionskrankheiten",
+      "description": "Durch Krankheitserreger verursachte Erkrankungen",
+      "color": "#2ECC71",
+      "icon": "🦠"
+    },
+    {
+      "id": "CAT004",
+      "name": "Neurologische Erkrankungen",
+      "description": "Erkrankungen des Nervensystems und Gehirns",
+      "color": "#9B59B6",
+      "icon": "🧠"
+    }
+  ]
+}

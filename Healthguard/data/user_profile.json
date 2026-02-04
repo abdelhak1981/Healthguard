@@ -1,0 +1,19 @@
+{
+  "personal_info": {
+    "name": "abdelhak Elbay",
+    "age": "44",
+    "blood_type": "o-"
+  },
+  "medical_history": {
+    "conditions": [],
+    "allergies": []
+  },
+  "medications": [
+    {
+      "name": "tabletten",
+      "dosage": "80g",
+      "frequency": "1",
+      "added_date": "2025-11-27"
+    }
+  ]
+}
